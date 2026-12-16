@@ -1,0 +1,4 @@
+f63789365dd56bfc255f30fb04d797515681ca823e0f28a50f975ca088937f52  Erdos601-Atharva.pdf
+1762fe631df1bc37b7f8bc7f80ec8beeed4d61dea1c897ad0b3b0e870ed1ee28  Erdos601-CH-Exact-Pinned-Verification-2026-12-14.zip
+161f5c8f82c55a6b664d9a5a5b925a2f8a67a1b376cb3282ee78cf36d0651c76  Erdos601-Clean-Project-Certification.zip
+1089085a7f3616d68152d981a54dca697f5864c50a940dabb968bc4b55a3fc31  Erdos601-LaTeX-Source.zip
